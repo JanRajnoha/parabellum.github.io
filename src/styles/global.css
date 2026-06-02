@@ -1,9 +1,9 @@
 /* ─── Design Tokens ───────────────────────────────────────────────────────── */
 :root {
   /* Colors */
-  --color-bg:           #0e1a0e;
+  --color-bg:           #0f2610;
   --color-surface:      #131a10;
-  --color-surface-2:    #0e1a0e;
+  --color-surface-2:    #0f2610;
   --color-surface-3:    #0c1209;
   --color-accent:       #c49a52;
   --color-accent-hover: #d4aa62;
