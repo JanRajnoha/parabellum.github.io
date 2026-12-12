@@ -129,6 +129,22 @@
   color: var(--color-text-muted);
 }
 
+/* Author credit — pushed to the right end of the bottom row */
+.ft-credit {
+  margin-left: auto;
+  font-weight: 400;
+}
+
+.ft-credit-name {
+  font-weight: 700;
+  color: var(--color-text-muted);
+  transition: color var(--transition);
+}
+
+.ft-credit:hover .ft-credit-name {
+  color: var(--color-accent);
+}
+
 /* ─── Responsive ─────────────────────────────────────────────────────────────── */
 @media (max-width: 640px) {
   .ft-main {
@@ -140,5 +156,10 @@
 
   .ft-bottom {
     gap: 1.4rem;
+  }
+
+  .ft-credit {
+    margin-left: 0;
+    flex-basis: 100%;
   }
 }

@@ -74,6 +74,9 @@ export default function Footer() {
           <a href={contact.reservationUrl} target="_blank" rel="noopener noreferrer" className="ft-bottom-link">
             Rezervace
           </a>
+          <a href="https://janrajnoha.cz" target="_blank" rel="noopener noreferrer" className="ft-bottom-link ft-credit">
+            Vytvořil <span className="ft-credit-name">Jan Rajnoha</span>
+          </a>
         </nav>
 
       </div>
